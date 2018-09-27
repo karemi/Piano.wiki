@@ -16,6 +16,7 @@ As-Is:
 --> 2 opportunities to embed feedback processes without media break (step 4 and 7)
 
 To-Be:
+
 (...)
 4. Put device on reader to store order information and give feedback regarding waiting time
 (...)
