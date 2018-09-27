@@ -21,7 +21,7 @@ To-Be:
 4. Put device on reader to store order information and give feedback regarding waiting time
 (...)
 7. Put device on reader to show order balance and give feedback about food satisfaction
-(...)
+
 
 How to collect Feedback?
 - Give feedback via external display near card reader
