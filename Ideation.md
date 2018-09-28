@@ -39,3 +39,10 @@ Feedback Scale?
 - Stars 1-3
 - like/dislike; Thumbs up/down
 - Grades 1-6
+
+Priorization of Feedback methods:
+- Traffic light method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
+- Star-slider (1 big reader where device will be slided from left to right to give feedback stars (1-5)
+- Star-tapping (1 reader where the customer taps the device against between 1 and 5 times to give feedback stars (1-5)
+
+-> to be further investigated and tested in exploration & experimentation phase
