@@ -5,6 +5,7 @@
 - [Living Lab Method](https://github.com/karemi/Piano/wiki/Living-Lab-Method)
 - [IoT Principles](https://github.com/karemi/Piano/wiki/IoT-Principles)
 - [IoT Architecture](https://github.com/karemi/Piano/wiki/IoT-Architecture)
+- [Economic Principles for IoT](https://github.com/karemi/Piano/wiki/Economic-Principles-for-IoT)
 
 ## [Co-Creation](https://github.com/karemi/Piano/wiki/Co-Creation)
 
