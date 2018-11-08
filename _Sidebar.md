@@ -7,9 +7,12 @@
 - [IoT Architecture](https://github.com/karemi/Piano/wiki/IoT-Architecture)
 
 ## [Co-Creation](https://github.com/karemi/Piano/wiki/Co-Creation)
-- [Personas](https://github.com/karemi/Piano/wiki/Personas)
+
 - [Analysis](https://github.com/karemi/Piano/wiki/Analysis)
 - [Ideation](https://github.com/karemi/Piano/wiki/Ideation)
+- [Personas](https://github.com/karemi/Piano/wiki/Personas)
+- [Value Proposition & Lean Canvas](https://github.com/karemi/Piano/wiki/Value-Proposition-&-Lean-Canvas)
+- [Product Box & Elevator Pitch](https://github.com/karemi/Piano/wiki/Product-Box-&-Elevator-Pitch)
 - [Co-Design](https://github.com/karemi/Piano/wiki/Co-Design)
 
 ## [Exploration](https://github.com/karemi/Piano/wiki/Exploration)
