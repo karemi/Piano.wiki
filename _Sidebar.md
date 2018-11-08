@@ -7,7 +7,7 @@
 - [IoT Architecture](https://github.com/karemi/Piano/wiki/IoT-Architecture)
 
 ## [Co-Creation](https://github.com/karemi/Piano/wiki/Co-Creation)
-
+- [Personas] (https://github.com/karemi/Piano/wiki/Personas)
 - [Analysis](https://github.com/karemi/Piano/wiki/Analysis)
 - [Ideation](https://github.com/karemi/Piano/wiki/Ideation)
 - [Co-Design](https://github.com/karemi/Piano/wiki/Co-Design)
