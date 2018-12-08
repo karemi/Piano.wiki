@@ -1,6 +1,6 @@
-# How to embed feedback process into existing self-service restaurant customer journey?
+## How to embed feedback process into existing self-service restaurant customer journey?
 
-## AS-IS-Situation:
+### AS-IS-Situation:
 The current process in the self-service-restaurant Apiano is describe below.
 
 ![](https://user-images.githubusercontent.com/43635147/49688478-20521200-fb13-11e8-8c6f-156217e1a8c1.JPG)
