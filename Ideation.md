@@ -1,18 +1,10 @@
-How to embed feedback process into existing self-service restaurant customer journey?
+# How to embed feedback process into existing self-service restaurant customer journey?
 
-As-Is:
-1. Receive *device* at entry/register from service staff 
-2. Choose food station and wait in line
-3. Order food
-4. Put device on reader to store order information 
-5. Enjoy meal! :)
-6. Bring device back to register
-7. Put device on reader to show order balance
-8. Pay bill with cash or card
+## AS-IS-Situation:
+The current process in the self-service-restaurant Apiano is describe below.
 
---> Currently no feedback collected during the visit. No request for customer feedback. Only procactive feedback through customer.
-- External platforms: Google, Yelp, tripadvisor etc.
-- Feedback form on own website
+![](https://user-images.githubusercontent.com/43635147/49688478-20521200-fb13-11e8-8c6f-156217e1a8c1.JPG)
+
 --> 2 opportunities to embed feedback processes without media break (step 4 and 7)
 
 To-Be:
