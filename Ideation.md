@@ -5,26 +5,23 @@ The current process in the self-service-restaurant Apiano is describe below.
 
 ![](https://user-images.githubusercontent.com/43635147/49688478-20521200-fb13-11e8-8c6f-156217e1a8c1.JPG)
 
---> 2 opportunities to embed feedback processes without media break (step 4 and 7)
-
-To-Be:
-
+### TO-BE-Situation:
+We identified two opportunities to embed feedback processes without media break: in step 4 and step 7
 (...)
 4. Put device on reader to store order information and give feedback regarding waiting time
 (...)
 7. Put device on reader to show order balance and give feedback about food satisfaction
 
+### How to collect Feedback?
+* Give feedback via external display near card reader
+* 3 different registers
+* Present 3 readers (same functionality) with different meanings regarding feedback
+* Swipe-motion detection: Stars appearing depending where device is located
+* Duration of device on reader influences rating
+* Tapping device on reader generates numbers of rating scale
+* 3 feedback boxes where device is being returned
 
-How to collect Feedback?
-- Give feedback via external display near card reader
-- 3 different registers
-- Present 3 readers (same functionality) with different meanings regarding feedback
-- Swipe-motion detection: Stars appearing depending where device is located
-- Duration of device on reader influences rating
-- Tapping device on reader generates numbers of rating scale
-- 3 feedback boxes where device is being returned
-
-Feedback Scale?
+### Feedback Scale?
 - Traffic light: red, yellow, green
 - Good, neutral, bad
 - Stars 1-5
