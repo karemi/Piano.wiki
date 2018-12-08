@@ -3,6 +3,12 @@
 ### AS-IS-Situation:
 The current process in the self-service-restaurant Apiano is describe below.
 ![](https://user-images.githubusercontent.com/43635147/49688478-20521200-fb13-11e8-8c6f-156217e1a8c1.JPG)
+As described the current technologies which are used are: 
+* NFC-cards to store the order
+* NFC-readers to write and read the order information on the card
+* computers to enter food order into the system so it can be written on the card
+* cash register systems to compile the invoice
+* cash cards / credit cards Readers to pay the bill
 
 ### TO-BE-Situation:
 We identified two opportunities to embed feedback processes without media break: in step 3 and step 6
