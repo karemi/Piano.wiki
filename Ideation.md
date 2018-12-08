@@ -6,12 +6,12 @@ The current process in the self-service-restaurant Apiano is describe below.
 ![](https://user-images.githubusercontent.com/43635147/49688478-20521200-fb13-11e8-8c6f-156217e1a8c1.JPG)
 
 ### TO-BE-Situation:
-We identified two opportunities to embed feedback processes without media break: in step 4 and step 7
+We identified two opportunities to embed feedback processes without media break: in step 3 and step 6
 
 (...)
-4. Put device on reader to store order information and give feedback regarding waiting time
+3. Put device on reader to store order information and give feedback regarding waiting time
 (...)
-7. Put device on reader to show order balance and give feedback about food satisfaction
+6. Put device on reader to show order balance and give feedback about food satisfaction
 
 ### How to collect Feedback?
 * Give feedback via external display near card reader
@@ -23,16 +23,16 @@ We identified two opportunities to embed feedback processes without media break:
 * 3 feedback boxes where device is being returned
 
 ### Feedback Scale?
-- Traffic light: red, yellow, green
-- Good, neutral, bad
-- Stars 1-5
-- Stars 1-3
-- like/dislike; Thumbs up/down
-- Grades 1-6
+* Traffic light: red, yellow, green
+* Good, neutral, bad
+* Stars 1-5
+* Stars 1-3
+* like/dislike; Thumbs up/down
+* Grades 1-6
 
 Priorization of Feedback methods:
-- Traffic light method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
-- Star-slider (1 big reader where device will be slided from left to right to give feedback stars (1-5)
-- Star-tapping (1 reader where the customer taps the device against between 1 and 5 times to give feedback stars (1-5)
+* Traffic light method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
+* Star-slider (1 big reader where device will be slided from left to right to give feedback stars (1-5)
+* Star-tapping (1 reader where the customer taps the device against between 1 and 5 times to give feedback stars (1-5)
 
 -> to be further investigated and tested in exploration & experimentation phase
