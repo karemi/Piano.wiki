@@ -7,6 +7,7 @@ The current process in the self-service-restaurant Apiano is describe below.
 
 ### TO-BE-Situation:
 We identified two opportunities to embed feedback processes without media break: in step 4 and step 7
+
 (...)
 4. Put device on reader to store order information and give feedback regarding waiting time
 (...)
