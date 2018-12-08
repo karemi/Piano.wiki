@@ -2,7 +2,6 @@
 
 ### AS-IS-Situation:
 The current process in the self-service-restaurant Apiano is describe below.
-
 ![](https://user-images.githubusercontent.com/43635147/49688478-20521200-fb13-11e8-8c6f-156217e1a8c1.JPG)
 
 ### TO-BE-Situation:
@@ -29,6 +28,7 @@ We identified two opportunities to embed feedback processes without media break:
 * Stars 1-3
 * like/dislike; Thumbs up/down
 * Grades 1-6
+![](https://user-images.githubusercontent.com/43635147/49688612-221cd500-fb15-11e8-82f8-2e8bef94ad5d.JPG)
 
 ### Priorization of Feedback methods:
 * Traffic light method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
