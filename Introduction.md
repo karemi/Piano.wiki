@@ -5,5 +5,6 @@ We are 4 Masters students at Herman Hollerith Zentrum in Böblingen, graduating 
 
 As the field of application for our IoT solution we chose "Embedded Feedback Systems" within the scope of a restaurant visit, specifically a Fast-Casual-Restaurant with a self-service system. Since existing feedback systems in restaurants usually make users interrupt their routine and submit feedback via separate channels, we aimed to integrate the customer feedback into the regular order and payment process without causing any additional effort or process steps. 
 
-We applied the **Living Lab Method** that consists of the 4 phases Co-Creation, Exploration, Experimentation and Evaluation. 
-_How many iterations, what results, video? _
+We applied the **Living Lab Method** that consists of the 4 phases **Co-Creation**, **Exploration**, **Experimentation** and **Evaluation**.
+
+_How many iterations, what results, video?_
