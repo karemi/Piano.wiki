@@ -1,4 +1,4 @@
-The team consists of the following persons:
+The Apiano-Team consists of the following participants:
 
 | ![](https://user-images.githubusercontent.com/43635147/48212614-42257100-e37c-11e8-85b4-f8d2c1a403c0.png) | Karen Obernesser | Rolle |
 | --- | --- | --- |
