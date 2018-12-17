@@ -5,7 +5,7 @@ The Smart Apiano Feedback Service aims to significantly reduce the "break of med
 The Smart Apiano Feedback Service meets all design principles for IoT applications:
 
 ## Invisibility
-
+* **Technology works in the background / no separate use of technology:** 
 
 
 
