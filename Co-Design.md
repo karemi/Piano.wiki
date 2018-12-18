@@ -1,1 +1,3 @@
-asdf
+- Möglichkeiten aufzählen, die wir gesammelt haben + Gedanken dazu
+- Erklären, warum wir unterschiedliche Möglichkeiten verworfen haben
+- Was sind die Gründe, warum wir uns auf die beiden finalen Möglichkeiten geeinigt haben
