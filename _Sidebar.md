@@ -27,7 +27,6 @@
 - [User Story Mapping & MVP](https://github.com/karemi/Piano/wiki/User-Story-Map-&-MVP)
 - [Living Lab Set-Up](https://github.com/karemi/Piano/wiki/Living-Lab-Set-up)
 - [Hypothesen](https://github.com/karemi/Piano/wiki/Hypothesen)
-- [Test Phase 2](https://github.com/karemi/Piano/wiki/Test-Phase-2)
 - [Data Collection](https://github.com/karemi/Piano/wiki/Data-Collection)
 
 ## [Evaluation](https://github.com/karemi/Piano/wiki/Evaluation)
