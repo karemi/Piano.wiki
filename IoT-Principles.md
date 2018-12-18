@@ -11,8 +11,8 @@ The Smart Apiano Feedback Service meets all design principles for IoT applicatio
 
 
 ## Manual Override
-* User intervention can overwrite default settings: EXPLAIN
-* System recognizes and accepts priority of manual overwrite: EXPLAIN
+* User intervention can overwrite default settings: Customer in Restaurant has the option to ignore the Apiano feedback system
+* System recognizes and accepts priority of manual overwrite: Feedback System / Card readers give preferred treatment
 
 
 ## Feedback
