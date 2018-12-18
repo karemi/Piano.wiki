@@ -1,1 +1,1 @@
-[test](https://github.com/karemi/Piano/issues/4)
+![](https://github.com/karemi/Piano/issues/4)
