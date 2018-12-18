@@ -1,1 +1,1 @@
-![](https://github.com/karemi/Piano/issues/4)
+![](https://user-images.githubusercontent.com/43635155/50167383-564c7e80-02e9-11e9-95aa-a3922417e6b9.jpg)
