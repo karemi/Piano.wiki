@@ -1,1 +1,1 @@
-After we identified the two persona "Anna" and "Bernd". We tried to get a deeper understanding of these customer groups by defining their customer jobs, their pains and gains. 
+After we identified the two persona "Anna" and "Bernd". We tried to get a deeper understanding of these customer groups by using the Value Proposition Canvas Model.
