@@ -12,7 +12,8 @@
 - [Analysis](https://github.com/karemi/Piano/wiki/Analysis)
 - [Ideation](https://github.com/karemi/Piano/wiki/Ideation)
 - [Personas](https://github.com/karemi/Piano/wiki/Personas)
-- [Value Proposition & Lean Canvas](https://github.com/karemi/Piano/wiki/Value-Proposition-&-Lean-Canvas)
+- [Value Proposition](https://github.com/karemi/Piano/wiki/Value-Proposition)
+- [Lean Canvas](https://github.com/karemi/Piano/wiki/Lean-Canvas)
 - [Product Box & Elevator Pitch](https://github.com/karemi/Piano/wiki/Product-Box-&-Elevator-Pitch)
 - [Co-Design](https://github.com/karemi/Piano/wiki/Co-Design)
 
@@ -33,6 +34,5 @@
 - [Data Analysis](https://github.com/karemi/Piano/wiki/Data-analysis)
 - [Validation](https://github.com/karemi/Piano/wiki/Validation)
 - [Conclusion](https://github.com/karemi/Piano/wiki/Conclusion)
-
 
 
