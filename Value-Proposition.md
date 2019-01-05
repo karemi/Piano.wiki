@@ -1,0 +1,1 @@
+After we identified the two persona "Anna" and "Bernd". We tried to get a deeper understanding of these customer groups by defining their customer jobs, their pains and gains. 
