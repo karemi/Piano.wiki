@@ -7,6 +7,7 @@ Im ersten Schritt haben wir uns überlegt, in welchem Bereich unseren alltäglic
 2. Bei der Nutzung der Bahn könnte man die Qualität der Züge sowie Verspätungen oder ähnliches bewerten
 3. Nach bzw. während einer Unterrichtsstunde könnte man dem Professor Feedback geben
 4. Bei der Bezahlung im Restaurant könnte man zu der Qualität des Essen und der Servicequalität Feedback geben
+![](https://user-images.githubusercontent.com/43635147/50859473-bd62cd80-1393-11e9-909b-a9ab6e628d98.png)
 
 Im nächsten Schritt haben wir uns überlegt, bei welchen Szenarien es überhaupt sinnvoll ist einen Feedbackprozess zu implementieren und in welcher Situation wir bereits digitale Prozesse haben, an die wir anknüpfen können oder wo man leicht einen digitalen Prozess implementieren kann, der die IoT Prinzipien erfüllt.
 1. Bei dem Flugzeug-Szenario haben wir die Problematik gesehen, dass auf Kurzstreckenflügen oft kein Service mehr angeboten wird, den man bewerten könnte. Zudem wird das Flugerlebnis im Allgemeinen stark durch externe Faktoren wie Witterung beeinflusst weshalb ein objektives und sinnvolles Feedback nur bedingt möglich ist.
