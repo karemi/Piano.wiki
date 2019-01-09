@@ -1,21 +1,17 @@
-- Möglichkeiten aufzählen, die wir gesammelt haben + Gedanken dazu
-- Erklären, warum wir unterschiedliche Möglichkeiten verworfen haben
-- Was sind die Gründe, warum wir uns auf die beiden finalen Möglichkeiten geeinigt haben
-
-Im ersten Schritt haben wir uns überlegt, in welchem Bereich unseren alltäglichen Leben wir gerne Feedback geben würden, aber es selten bis gar nicht machen. Dabei kamen wir auf unterschiedlichste Situationen:
-1. Nach einem Flug könnte man den Service bewerten und den Flug im Ganzen
-2. Bei der Nutzung der Bahn könnte man die Qualität der Züge sowie Verspätungen oder ähnliches bewerten
-3. Nach bzw. während einer Unterrichtsstunde könnte man dem Professor Feedback geben
-4. Bei der Bezahlung im Restaurant könnte man zu der Qualität des Essen und der Servicequalität Feedback geben
+In the first step, we considered in which area of our daily lives we would like to give feedback, but do it rarely or not at all. We found a variety of situations:
+1. After a flight you could evaluate the service and the flight as a whole
+2. When using the railway, the quality of the trains and delays or similar could be evaluated
+3. After or during a lesson students could give feedback to the professor
+4. When paying in the restaurant, you could give feedback on the quality of the food and the service quality
 ![](https://user-images.githubusercontent.com/43635147/50859473-bd62cd80-1393-11e9-909b-a9ab6e628d98.png)
 
-Im nächsten Schritt haben wir uns überlegt, bei welchen Szenarien es überhaupt sinnvoll ist einen Feedbackprozess zu implementieren und in welcher Situation wir bereits digitale Prozesse haben, an die wir anknüpfen können oder wo man leicht einen digitalen Prozess implementieren kann, der die IoT Prinzipien erfüllt.
-1. Bei dem Flugzeug-Szenario haben wir die Problematik gesehen, dass auf Kurzstreckenflügen oft kein Service mehr angeboten wird, den man bewerten könnte. Zudem wird das Flugerlebnis im Allgemeinen stark durch externe Faktoren wie Witterung beeinflusst weshalb ein objektives und sinnvolles Feedback nur bedingt möglich ist.
-2. Die Deutsche Bahn ist dafür bekannt ihre Verspätungsziele schon vor Jahresende zu untertreffen und ihre Kunden auch nicht zurückscheuen offen in den Sozialen Medien Feedback zu geben und direkte Verbesserungsvorschläge zu äußern. Deshalb haben wir uns dafür entschieden, dass es keinen weiteren Feedbackprozess braucht.
-3. Ein eingebetteter Feedback-Prozess während oder zum Abschluss einer Unterrichtsstunde wäre eine spannende Idee, jedoch haben wir da ein Umsetzungsproblem festgestellt, denn Schüler oder Studenten werden von dem Dozenten bewertet. Deshalb würde vermutlich ein überdurchschnittliches positives Feedback vor Notenabgabe zustande kommen, da der Dozent das Feedback der Studenten während der Unterrichtsstunde evtl. mitbekommen könnte und die Schüler befürchten könnten, dass es ihre Note beeinflusst.
-4. Im Restaurant würde man gerne direkter und ehrlicheres Feedback geben, wenn der Service bzw. die Qualität des Essens schlecht war, jedoch möchte man dies in seltensten Fällen der Bedienung direkt ins Gesicht sagen, da es der gesellschaftlichen Etikette widerspricht und man selber dabei unwohl fühlt. Jedoch gibt es bereits einige Self-Service-Restaurants, die mit digitalen Medien im Bestell- und Abrechnungsvorgang arbeiten - dort wäre ein guter Ansatzpunkt, um einen eingebetten Feedbackprozess mithilfe von IoT zu implementieren.
+In the next step, we discussed for which scenarios it would make sense to implement a feedback process at all and in which situation we already have digital processes that we can build on or where it is easy to implement a digital process that meets the IoT principles.
+1. In the airplane scenario, we have seen the problem that on short-haul flights there is often no service offered that can be evaluated. In addition, the flight experience is generally strongly influenced by external factors such as weather conditions, which is why objective and meaningful feedback is only possible to a limited extent.
+2. Deutsche Bahn is known for meeting its delay targets before the end of the year and its customers are not afraid to give open feedback in the social media and make direct suggestions for improvement. That is why we have decided that no further feedback process is required.
+3. An embedded feedback process during or at the end of a lesson would be an exciting idea, but we have identified an implementation problem because students are evaluated by the lecturer. Therefore, an above-average positive feedback would probably come about before grades are given, as the teacher might be able to get the feedback from the students during the lesson and the students might be afraid that it might influence their grade.
+4. In a restaurant you often would like to give more direct and honest feedback if the service or the quality of the food was bad, but in very rare cases you would like to say this directly to the face of the waitress, because it contradicts social etiquette and you feel uncomfortable. However, there are already some self-service restaurants that work with digital media in the ordering and billing process - this would be a good starting point to implement an embedded feedback process using IoT.
 
-Aufgrund des bereits vorhandenen digitalen Prozesses zur Bestellung und Abrechnung sowie der Möglichkeit Feedback in einer Situation zu geben, in der man sich oft scheut Feedback zu geben, haben wir uns für das vierte Szenario entschieden.
+Due to the already existing digital process for ordering and billing as well as the possibility to give feedback in a situation where one is often afraid to give feedback, we decided on the fourth scenario.
 ![](https://user-images.githubusercontent.com/43635147/50885674-aac9b200-13ee-11e9-9b2a-149984ae6ce9.png)
 
-Eine genaue Analyse des As-Is-Prozesses und der To-Be-Situation von Feedbackprozessen in einem Self-Service-Restaurant finden Sie in der Section "[Ideation](https://github.com/karemi/Piano/wiki/Ideation)"
+You can find a detailed analysis of the As-Is process and the To-Be situation of feedback processes in a self-service restaurant in the section "[Ideation](https://github.com/karemi/Piano/wiki/Ideation)"
