@@ -17,3 +17,5 @@ Im nächsten Schritt haben wir uns überlegt, bei welchen Szenarien es überhaup
 
 Aufgrund des bereits vorhandenen digitalen Prozesses zur Bestellung und Abrechnung sowie der Möglichkeit Feedback in einer Situation zu geben, in der man sich oft scheut Feedback zu geben, haben wir uns für das vierte Szenario entschieden.
 ![](https://user-images.githubusercontent.com/43635147/50885674-aac9b200-13ee-11e9-9b2a-149984ae6ce9.png)
+
+Eine genaue Analyse des As-Is-Prozesses und der To-Be-Situation von Feedbackprozessen in einem Self-Service-Restaurant finden Sie in der Section "[Ideation](https://github.com/karemi/Piano/wiki/Ideation)"
