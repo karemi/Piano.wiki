@@ -1,4 +1,4 @@
-## Why is feedback important for restaurants and how can it be implemented?
+## Analysis of feedback options in a restaurant
 
 ### Why is feedback important for restaurants?
 Restaurants are highly dependent on customers. A satisfied customer will also visit the restaurant again, but whether customers repeatedly visit the restaurant is very difficult for the restaurant to comprehend. Therefore it would be helpful to ask the customers about their satisfaction after their stay and to get feedback on what could be improved during the next visit. <br>
