@@ -12,8 +12,11 @@ As described the current technologies which are used are:
 
 ### TO-BE-Situation:
 We identified two opportunities to embed feedback processes without media break: in step 3 and step 6 <br>
+(...) <br>
 3. Put device on reader to store order information and give feedback regarding waiting time <br>
+(...) <br>
 6. Put device on reader to show order balance and give feedback about food satisfaction <br>
+(...) <br>
 
 ### How to collect Feedback?
 * Give feedback via external display near card reader
