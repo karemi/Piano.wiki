@@ -9,13 +9,13 @@
 
 ## [Co-Creation](https://github.com/karemi/Piano/wiki/Co-Creation)
 
+- [Co-Design](https://github.com/karemi/Piano/wiki/Co-Design)
 - [Analysis](https://github.com/karemi/Piano/wiki/Analysis)
 - [Ideation](https://github.com/karemi/Piano/wiki/Ideation)
 - [Personas](https://github.com/karemi/Piano/wiki/Personas)
 - [Value Proposition](https://github.com/karemi/Piano/wiki/Value-Proposition)
 - [Lean Canvas](https://github.com/karemi/Piano/wiki/Lean-Canvas)
 - [Product Box & Elevator Pitch](https://github.com/karemi/Piano/wiki/Product-Box-&-Elevator-Pitch)
-- [Co-Design](https://github.com/karemi/Piano/wiki/Co-Design)
 
 ## [Exploration](https://github.com/karemi/Piano/wiki/Exploration)
 
