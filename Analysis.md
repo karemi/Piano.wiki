@@ -24,12 +24,10 @@ We decided that it would be hard to implement an observed feedback process in a 
 - During the payment process you could give feedback by signing the bill, for example you could have different fields where you can sign dependent on how satisfied you were.
 - You can leave the restaurant through different doors dependent on how good the quality of the food was.
 
-Setting:
-- Restaurant with existing digital infrastructure
-- Premium self-service restaurant
-- Some sort of device to identify, store information of ordered food and pay for food
-- Name: Piano
+### Setting:
+In order to make the whole implementation process easier, we have oriented ourselves towards a premium self-service restaurant. It was important to us that the food was of high quality, so that there was also a reason to give feedback if the food did not meet the expectations. In addition, the existing digital technology in a self-service restaurant simplifies the use of IoT. <br>
+You can find a more detailed analysis of the As-Is process and which IoT possibilities you can use to reach the To-Be process in the section "[Ideation](https://github.com/karemi/Piano/wiki/Ideation)".
 
-Limitations/Points to consider
-- Feedback influenced by human interaction with restaurant employees (social pressure)
+### Limitations / Points to consider:
+- Feedback is influenced by human interaction with restaurant employees (social pressure)
 - Difference between food or service feedback not obvious
