@@ -1,18 +1,3 @@
-Where is feedback important? 
-- Lectures
-- Facilities
-- Services in general like Airlines, Airports, Hotels and luxury Retail where Customer satisfaction is important.
-- Restaurants
-
-Where is feedback most valuable for the business model (customers/companies)? How can feedback create value?
-- direct customer interaction
-- business is highly dependent on customer satisfaction and therefore revenue
-- Restaurants attract a broad customer base
-
-Feedback retrospectivly or during the customer experience? Feedback during the process to make real-time reaction possible or after the process for retrospesctive?
-- directly influence customer experience and avoid complaints 
-- generate Data for business process optimization
-
 RESTAURANTS
 - Highly dependent on customer feedback and satisfaction
 - allow 2-dimensional Feedback: Service and Food
@@ -38,5 +23,3 @@ Setting:
 Limitations/Points to consider
 - Feedback influenced by human interaction with restaurant employees (social pressure)
 - Difference between food or service feedback not obvious
-
-
