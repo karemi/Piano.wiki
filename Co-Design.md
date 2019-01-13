@@ -1,4 +1,14 @@
-In the first step, we considered in which area of our daily lives we would like to give feedback, but do it rarely or not at all. We found a variety of situations:
+First of all, we thought about feedback in in general and asked ourselves in which business models feedback is most valuable and how can feedback create added value?
+- Business models with direct customer interaction
+- Business which is highly dependent on customer satisfaction and therefore revenue
+- Business models which attract a broad customer base
+
+Then we thought about when it would be best to collect feedback. Is it better to collect a partial feedback during the customer interaction (e.g. about the meal service during a flight) or to collect a complete feedback after the conclusion of a customer interaction?
+- With a partial feedback it is possible to influence the customer satisfaction during the customer interaction and to avoid complaints.
+- With an overall feedback you can review the whole process and you have a completed data set.
+
+
+To transfer our theoretical considerations to an application example, we considered in which area of our daily lives we would like to give feedback, but do it rarely or not at all. We found a variety of situations:
 1. After a flight you could evaluate the service and the flight as a whole
 2. When using the railway, the quality of the trains and delays or similar could be evaluated
 3. After or during a lesson students could give feedback to the professor
