@@ -27,4 +27,4 @@ In the next step, we discussed for which scenarios it would make sense to implem
 Due to the already existing digital process for ordering and billing as well as the possibility to give feedback in a situation where one is often afraid to give feedback, we decided on the fourth scenario.
 ![](https://user-images.githubusercontent.com/43635147/50885674-aac9b200-13ee-11e9-9b2a-149984ae6ce9.png)
 
-You can find a detailed analysis of our consideration about feedback in a restaurant in the section "[Analysis](https://github.com/karemi/Piano/wiki/Analysis)" and a analysis of the As-Is process and the To-Be situation of feedback processes in a self-service restaurant in the section "[Ideation](https://github.com/karemi/Piano/wiki/Ideation)".
+You can find a detailed analysis of our consideration about feedback in a restaurant in the section "[Analysis](https://github.com/karemi/Piano/wiki/Analysis)" and an analysis of the As-Is process and the To-Be situation of feedback processes in a self-service restaurant in the section "[Ideation](https://github.com/karemi/Piano/wiki/Ideation)".
