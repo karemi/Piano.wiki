@@ -18,13 +18,11 @@ Customer feedback comes in multiple forms and from multiple sources, we have org
 We decided that it would be hard to implement an observed feedback process in a restaurant without the customers feeling monitored. that's why we thought about creating a mix of given and requested feedback, because on the one hand we ask the customer for feedback and want to know how satisfied he is (requested feedback), but on the other hand IoT should allow feedback to happen without media disruption and be so well integrated into the existing process that the customer thinks he gives feedback on his own initiative (given feedback)
 
 ### How can feedback be embedded in existing processes during a restaurant visit?
-- table
-- silverware
-- weight of food
-- face recognition 
-- health data like heart rate
-- signing receipt with
-- Exiting the restaurant (different doors etc.)
+- Feedback could be integrated into the table and you could give feedback by touching the table.
+- Feedback could be integrated into the tableware and the change in weight could be used to measure how good the food tasted.
+- With the help of face recognition or health data like heart rate you could measure how good the food tasted or how kind the service was.
+- During the payment process you could give feedback by signing the bill, for example you could have different fields where you can sign dependent on how satisfied you were.
+- You can leave the restaurant through different doors dependent on how good the quality of the food was.
 
 Setting:
 - Restaurant with existing digital infrastructure
