@@ -13,3 +13,4 @@ During the checkout process, customers evaluate the quality of the food. By link
 
 ### 3. Customers can give feedback without media disruption
 Because the feedback process is integrated into the existing ordering and payment process, customers can give feedback simply, without extra effort and without media discontinuity. In addition, they can give feedback through a system rather than directly to a person, which reduces social pressure and makes feedback more honest. Apiano also benefits from this, because honest feedback shows more potential for improvement than feedback that has come about under social pressure.
+![](https://user-images.githubusercontent.com/43635147/51426759-82606580-1bef-11e9-9dbe-88785c787c36.png)
