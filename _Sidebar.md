@@ -31,8 +31,6 @@
 
 ## [Evaluation](https://github.com/karemi/Piano/wiki/Evaluation)
 
-- [Data Analysis](https://github.com/karemi/Piano/wiki/Data-analysis)
-- [Validation](https://github.com/karemi/Piano/wiki/Validation)
 - [Expected Outcome](https://github.com/karemi/Piano/wiki/Expected-Outcome)
 
 
