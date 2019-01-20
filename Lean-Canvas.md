@@ -6,6 +6,7 @@ Key for an embedded feedback process is the existing Apiano Card. Every guest ha
 
 This embedded feedback process works nearly  like a rating in an internet shop but in the real world. Apiano is the first restaurant which offers such a service and this creates itself a new customer experience. On the other hand feedback wakes up expectations. It is necessary to work with this feedback date. Investment in data scientists is a must to transform feedback in a better customer experience. After introducing this new embedded feedback process Apiano will publish results and derived actions in the restaurants. 
 
-In the end Apiano can optimize the customer experience with the feedback data and in this way create more income.The recommodation is to start with 20 branches in Germany in different cities.  
+In the end Apiano can optimize the customer experience with the feedback data and in this way create more income.The recommodation is to start with 20 branches in Germany in different cities. 
 
+ ![](https://github.com/karemi/Piano/blob/master/LeanCanvas_Apiano.jpg?raw=true)
 
