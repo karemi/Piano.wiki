@@ -8,7 +8,7 @@
 - [Economic Principles for IoT](https://github.com/karemi/Piano/wiki/Economic-Principles-for-IoT)
 
 ## [Co-Creation](https://github.com/karemi/Piano/wiki/Co-Creation)
-- [Personas](https://github.com/karemi/Piano/wiki/Personas)
+- [Product Box](https://github.com/karemi/Piano/wiki/Product Box)
 - [Co-Design](https://github.com/karemi/Piano/wiki/Co-Design)
 - [Analysis](https://github.com/karemi/Piano/wiki/Analysis)
 - [Ideation](https://github.com/karemi/Piano/wiki/Ideation)
