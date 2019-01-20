@@ -2,9 +2,10 @@ System gastronomy Apiano is a success story born in Germany. Until 2017 it has 2
 
 An embedded feedback process with IoT technology can solve this problem and create a base for a better customer experience. The Lean Canvas by Ash Maurya is an adaption of the Business model Canvas by Alexander Osterwalder. The Lean Canvas focuses more on the value for the customer. For that reason we choosed this model for an embedded feedback process in the Apiano restaurant. 
 
-Key for an embedded feedback process is the existing Apiano Card. Every guest has to use this card minimum twice in a restaurant visit and we used this touch points for taking up feedback. Equiped with IoT technology guests can give feedback at the food counter and rate the waiting time. In the end they can rate the visit overall at the cash desk. The advantage is that the feedback can combined with data like what they eat, drank, time and location.
+Key for an embedded feedback process is the existing Apiano Card. Every guest has to use this card minimum twice in a restaurant visit and we used this touch points for taking up feedback. Equiped with IoT technology guests can give feedback at the food counter and rate the waiting time. In the end they can rate the visit overall at the cash desk. Because the Apiano Card stores data like ordered food, drinks, time and location it is possible to combine this data with the individual feedback. 
 
-This embedded feedback process works like a rating in an internet shop but in the real world. Apiano is the first restaurant which offers such a service and this creates itself a new customer experience. On the other hand feedback wakes up expectations. It is necessary to work with this feedback data. Investment in data scientists is a must to transform feedback in a better customer experience. 
+This embedded feedback process works nearly  like a rating in an internet shop but in the real world. Apiano is the first restaurant which offers such a service and this creates itself a new customer experience. On the other hand feedback wakes up expectations. It is necessary to work with this feedback date. Investment in data scientists is a must to transform feedback in a better customer experience. After introducing this new embedded feedback process Apiano will publish results and derived actions in the restaurants. 
 
-After introducing this new embedded feedback process Apiano will publish results and derived actions in the restaurants. 
+In the end Apiano can optimize the customer experience with the feedback data and in this way create more income. 
+
 
