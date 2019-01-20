@@ -3,6 +3,8 @@
 
 We are 4 Masters students at Herman Hollerith Zentrum in Böblingen, graduating in "Digital Business Management". As part of the course "Internet of Things" we received the task to develop a concept of an embedded IoT application that can be used in everyday life. With the goal of creating a user-centered IoT solution, we applied the Living Lab innovation process, of which all process steps as well as the project findings and results are documented in this repository.
 
+### Smart Feedback at Apiono - "Rate like online but in the real world"
+
 As the field of application for our IoT solution we chose "Embedded Feedback Systems" within the scope of a restaurant visit, specifically a Fast-Casual-Restaurant with a self-service system. Since existing feedback systems in restaurants usually make users interrupt their routine and submit feedback via separate channels, we aimed to integrate the customer feedback into the regular order and payment process without causing any additional effort or process steps. 
 
 We applied the **Living Lab Method** that consists of the 4 phases **Co-Creation**, **Exploration**, **Experimentation** and **Evaluation**.
