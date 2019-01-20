@@ -1,1 +1,0 @@
-![](https://github.com/karemi/Piano/blob/master/ProductBox_Apiano.jpg?raw=true)
