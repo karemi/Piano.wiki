@@ -4,6 +4,6 @@ An smart feedback process with IoT technology can solve this problem and create 
 
 Apiano is the first restaurant which offers a "just in time rating"  in the real world and this creates itself a new customer experience. On the other hand feedback wakes up expectations. It is necessary to work with this feedback data. Investment in data scientists is a must to transform feedback in derived actions. In the end Apiano can optimize the customer experience with the feedback data and in this way create more income. The recommodation is to start with 20 branches in Germany in different cities. 
 ***
-### Lean Canvas - Smart Feedback System for restaurant Apiano
+### Lean Canvas - Smart Feedback at Apiano
 The Lean Canvas by Ash Maurya is an adaption of the Business model Canvas by Alexander Osterwalder. The Lean Canvas focuses more on the value for the customer. For that reason we choosed this model for an embedded feedback process in the Apiano restaurant. 
  ![](https://github.com/karemi/Piano/blob/master/LeanCanvas_Apiano.jpg?raw=true)
