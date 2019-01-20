@@ -8,14 +8,13 @@
 - [Economic Principles for IoT](https://github.com/karemi/Piano/wiki/Economic-Principles-for-IoT)
 
 ## [Co-Creation](https://github.com/karemi/Piano/wiki/Co-Creation)
-
+- [Personas](https://github.com/karemi/Piano/wiki/Personas)
 - [Co-Design](https://github.com/karemi/Piano/wiki/Co-Design)
 - [Analysis](https://github.com/karemi/Piano/wiki/Analysis)
 - [Ideation](https://github.com/karemi/Piano/wiki/Ideation)
 - [Personas](https://github.com/karemi/Piano/wiki/Personas)
 - [Value Proposition](https://github.com/karemi/Piano/wiki/Value-Proposition)
 - [Lean Canvas](https://github.com/karemi/Piano/wiki/Lean-Canvas)
-- [Product Box](https://github.com/karemi/Piano/wiki/Product Box)
 
 ## [Exploration](https://github.com/karemi/Piano/wiki/Exploration)
 
