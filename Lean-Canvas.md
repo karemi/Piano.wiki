@@ -1,5 +1,10 @@
-The Lean Canvas by Ash Maurya is an adaptation of the Business Model Canvas by Alexander Osterwalder. Ash Maurya focuses more on the value for the customer.
+System gastronomy Apiano is a success story born in Germany. Until 2017 it has 205 branches in more than 30 countries. However in the last years revenues declined significantly. For that reason it is necessary to know what is wrong to optimize the customer experience. Apiono introduced a feedback opportunity in the restaurants. After payment guest can enter feedback in an iPad. But only a few number of guests used this feedback opportunity and all the individual data like what they eat and drink are unknown. 
 
-The restaurant Apiano 
+An embedded feedback process with IoT technology can solve this problem and create a base for a better customer experience. The Lean Canvas by Ash Maurya is an adaption of the Business model Canvas by Alexander Osterwalder. The Lean Canvas focuses more on the value for the customer for that reason we choosed this model for an embedded feedback process in the Apiano restaurant. 
 
-Our potential customers are all coffee drinking employees, who are working in an office environment. The Brewbot is a B2C product which solves the problem of waiting for the coffee to be ready. We provide the solution for a personalized coffee in a faster way. The coffee machine identifies and remembers the type of coffee the customer drinks with a QR-Code on the coffee cup. The Value Proposition is the personalized experience we create. The coffee will be available faster and waiting lines will be avoided. We enter cooperation with coffee machine manufacturers to identify our target customer group. We provide the platform service for a monthly fee.
+Key for an embedded feedback process is the existing Apiano Card. Every guest has to use this card minimum twice in a restaurant visit and we used this touch points for taking up feedback. Equiped with IoT technology guests can give feedback at the food counter and rate the waiting time. In the end they can rate the visit overall at the cash desk. The advantage is that the feedback can combined with data like what they eat, drank, time and location.
+
+This embedded feedback process works like a rating in an internet shop but in the real world. Apiano is the first restaurant which offers such a service and this creates itself a new customer experience. On the other hand feedback wakes up expectations. It is necessary to work with this feedback data. Investment in data scientists is a must to transform feedback in a better customer experience. 
+
+After introducing this new embedded feedback process Apiano will publish results and derived actions in the restaurants. 
+
