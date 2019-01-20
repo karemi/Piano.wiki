@@ -8,5 +8,4 @@ This embedded feedback process works nearly  like a rating in an internet shop b
 
 In the end Apiano can optimize the customer experience with the feedback data and in this way create more income.The recommodation is to start with 20 branches in Germany in different cities.  
 
-![](https://github.com/karemi/Piano/blob/master/LeanCanvas_Apiano.png?raw=true)
 
