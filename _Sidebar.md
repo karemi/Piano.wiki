@@ -15,8 +15,7 @@
 - [Personas](https://github.com/karemi/Piano/wiki/Personas)
 - [Value Proposition](https://github.com/karemi/Piano/wiki/Value-Proposition)
 - [Lean Canvas](https://github.com/karemi/Piano/wiki/Lean-Canvas)
-- [Product Box](https://github.com/karemi/Piano/wiki/Product Box)
-- [Elevator Pitch](https://github.com/karemi/Piano/wiki/Elevator-Pitch)
+- [Product Box & Elevator Pitch](https://github.com/karemi/Piano/wiki/Product Box & Elevator-Pitch)
 ## [Exploration](https://github.com/karemi/Piano/wiki/Exploration)
 
 - [Test Platform Set-Up](https://github.com/karemi/Piano/wiki/Test-Platform-Set-up)
