@@ -6,6 +6,7 @@ The design of the living lab set up depends on the hypothesis which should valid
 
 2. The Smart Apiano Feedback itself creates a better customer experience. This will be validated when more than 50% of guest would agree (top two boxes). 
 
+3. Gained data deliver insights for better customer experience. The outcome should be minimum one potential action for optimization. 
 ### Living Lab Test design
 
 For validation of hypothesis 1 we produced a prototype for the feedback options. The both feedback options "Star Slider" and "Smily Box" are very different. For that reason we measure them separately in one Apiano location.
