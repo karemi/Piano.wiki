@@ -8,6 +8,7 @@ It is important that the feedback variants are seamlessly embedded into the proc
 Therefore we have decided for the following two feedback variants:
 
 **1. Star-Slider:** Swipe Card on a reader until you reached the count of stars you want (maximum: 5 stars)
+
 **2. Smiley-Methode:** Box with 3 inputs where you can put your card in (good, neutral, bad)
 
 ### Star-Slider Feedback
