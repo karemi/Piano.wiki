@@ -5,7 +5,7 @@ In the [Ideation](https://github.com/karemi/Piano/wiki/Ideation) Section we thou
 Since we identified two points in the current order & payment process where feedback could be integrated, we also decided to test two feedback variants.
 It is important that the feedback variants are seamlessly embedded into the process and carried out using the Apiano Card without any media disruption or noticeable interruption.
 
-Therefore we have decided for the following two feedback variants:
+Therefore we have decided to explore the following two feedback variants:
 
 **1. Star-Slider:** Swipe Card on a reader until you reached the count of stars you want (maximum: 5 stars)         
 **2. Smiley-Methode:** Box with 3 inputs where you can put your card in (good, neutral, bad)
