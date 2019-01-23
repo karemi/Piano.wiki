@@ -1,2 +1,7 @@
 There was an experimentation test-phase of 2 weeks in the Apiano Location Bockenheimer Landstraße in Frankfurt am Main Germany. 
 
+Data collected: 
+
+- 85% of guests gave their feedback: 95% at the cash-desk with "smiley-box", 75% at the food-counter with "star-slider". 
+
+- 
