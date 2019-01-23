@@ -1,8 +1,7 @@
 
-To bring an idea to life you have to explain your product to stakeholders. How could we convince the Apiano management to invest in the Apiano Smart Feedback and win branch leaders to test it. 
+To bring an idea to life you have to sell your product to stakeholders. How could we convince the Apiano management to invest in the Apiano Smart Feedback and how could we win branch leaders to test it. For that reason we developed a product vision. For this we used the Product Box technique which is used in the agile planning process because it delivers a good base for the user stories.
 ***
 ### The Product Box technique
-We used the Product Box technique which is used in the agile planning process because it delivers a base for the further user stories. 
 
 **What is the Product Box technique?**  
 Every commodity that you buy in the supermarket is wrapped in a box/cover. This box is the main medium for manufacturing companies to market. The limit print space on the box forces to communicate efficiently for what the product stands for. The benefit of this technique is to reach a consensus on the most important benefits and features offered.
@@ -13,6 +12,5 @@ Every team member creates a product box. The front side should include a product
 ### The Product Box
 
 ![](https://user-images.githubusercontent.com/43635155/51631750-c768fc80-1f4d-11e9-9298-848baae8bc05.png)
-
 
 
