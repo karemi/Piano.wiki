@@ -1,7 +1,8 @@
 ## Embedded Service
 
 A true IoT solution "embeds" a technology and the connected service into real-world objects and processes. This embedded solution is characterized by a seamless integration into the existing environment without any media disruption or other noticable interruption of performed activities.
-The Smart Apiano Feedback Service aims to significantly reduce the media disruptions within the feedback process of a restaurant visit by embedding the rating of the restaurant service in the physical world and combining it with process steps that the customer needs to perform anyway.
+
+The Smart Apiano Feedback Service follows the concept of the Embedded Service. It aims to significantly reduce the media disruptions within the feedback process of a Fast-Casual-Restaurant with a self-service system by embedding the rating of the restaurant service in the physical world and combining it with **process steps (link)** that the customer needs to perform anyway. For our first feedback option regarding the waiting time, realized through our **Star Slider Feedback**, the rating activity is combined with the **process step** of placing the card on a reader device so that the order can be booked on the card. The second feedback option regarding the    
 
 
 The Smart Apiano Feedback Service meets all design principles for IoT applications:
