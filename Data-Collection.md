@@ -4,6 +4,8 @@ There was an experimentation test-phase of 2 weeks in the Apiano Location Bocken
 
 - 780 guests gave feedback at food-counter, 4.760 guests used the feedback service at the cash-desk.  This means 95% of the guest gave their feedback with the "smiley-box", 75% with the "star-slider".
 
+- For all feedback Apiano got the rating data in combination what the guest ordered and at which time he was in the restaurant.
+
 - We got nearly 1.000 interviews. 
 
 - The "smiley box" is much easier to use. 
