@@ -1,4 +1,4 @@
-##Media disruptions and their cost
+## Media disruptions and their cost
 
 As the Internet of Things and the related technologies close the gap between the World Wide Web and the real world, this also significantly reduces the level of media disruption and the costs that come with such.
 
