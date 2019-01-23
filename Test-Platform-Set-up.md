@@ -8,7 +8,7 @@ It is important that the feedback variants are seamlessly embedded into the proc
 Therefore we have decided to explore the following two feedback variants:
 
 **1. Star-Slider:** Swipe Card on a reader until you reached the count of stars you want (maximum: 5 stars)         
-**2. Smiley-Methode:** Box with 3 inputs where you can put your card in (good, neutral, bad)
+**2. Smiley-Box:** Box with 3 inputs where you can put your card in (good, neutral, bad)
 
 ### Star-Slider Feedback
 We would embed the Star-Slider feedback in [process step #3](https://github.com/karemi/Piano/wiki/Ideation#as-is-situation). After ordering at the food counter you have to put the Apiano card on the card reader so that the order can be booked on the card. Instead of simply placing the card on the card reader, you can integrate the Star-Slider to evaluate the waiting time at the food counter. This means that instead of a small field, there is a larger rectangular field where the number of stars will light up when you swipe from left to right. As soon as you have reached the number of stars you want to give as feedback, you leave the card - at the same time the order is booked on the card. In order to comply with the [IoT principles](https://github.com/karemi/Piano/wiki/IoT-Principles#embedded-service) there is also the option to select "No feedback".
