@@ -17,7 +17,7 @@ The smileys box is to be used during the check-out process step. On the one hand
 
 What do we want to test?
 * We want to test if the feedback given is more "honest" than giving feedback to a real person about the food served.
-* In addition we would like to test if this combination of different steps, payment + card return + feedback leads to an efficiency increase in the checkout process.
+* In addition we would like to test if this combination of different steps, payment + card return + feedback leads to an efficiency increase of feedbacks in the checkout process.
 * Furthermore it is of interest which of the two feedback variants is used more often.
 
 **[!! Watch the Smileys-Box-Feedback-Video !!](https://ibm.box.com/s/wlle8czzegn5qze888i9gfn452pe2ajq)**
