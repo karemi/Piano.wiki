@@ -12,8 +12,16 @@ For validation of hypothesis 1 we produced a prototype for the feedback options.
 
 - The leader of an Apiano branch could apply for a participation. This guaranties an optimal support by employees for such an early test phase. 
 
-  
+- One food counter will be equipped with a "star slider" prototype. 
 
+- One side of the cash desk will be equipped with a "smiley box prototype". 
+
+- The experimentation duration is two weeks. 
+
+- The number of feedbacks due to number can be elecronicly measured. 
+
+- The subjective perception of Smart Apiano Feedback will be measured by interviews. 
+  
 
 
 
