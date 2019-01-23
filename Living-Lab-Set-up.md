@@ -8,6 +8,12 @@ The design of the living lab set up depends on the hypothesis which should valid
 
 ### Living Lab Test design
 
-The both feedback options "Slider
+For validation of hypothesis 1 we produced a prototype for the feedback options. The both feedback options "Star Slider" and "Smily Box" are very different. For that reason we measure them separately in one Apiano location.
+
+- The leader of an Apiano branch could apply for a participation. This guaranties an optimal support by employees for such an early test phase. 
+
+  
+
+
 
 
