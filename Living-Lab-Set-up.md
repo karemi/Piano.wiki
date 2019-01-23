@@ -21,7 +21,10 @@ For validation of hypothesis 1 we produced a prototype for the feedback options.
 - The number of feedbacks due to number can be elecronicly measured. 
 
 - The subjective perception of Smart Apiano Feedback will be measured by interviews. 
-  
 
+- In case of technical problems it can be switched in the "old" process. 
+
+- In the end there will be also an interview with employees and branch leader to get their impressions. 
+  
 
 
