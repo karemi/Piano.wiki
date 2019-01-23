@@ -8,8 +8,7 @@ There was an experimentation test-phase of 2 weeks in the Apiano Location Bocken
 
 - 60% of guests said the Smart Apiano Feedback Service is an added value: Reasons for: It feels customer oriented and the expect specific optimizations.
 
-
-
+![](https://user-images.githubusercontent.com/43635155/51632793-65f65d00-1f50-11e9-8ac9-e45696ff9c62.png)
 ### Conclusion
 
 - The Smart Apiano Feedback works
