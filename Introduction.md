@@ -9,5 +9,3 @@ As the field of application for our IoT solution we chose "Embedded Feedback Sys
 
 ### Procedure
 We applied the **[Living Lab Method](https://github.com/karemi/Piano/wiki/Living-Lab-Method)** that consists of the 4 phases **Co-Creation**, **Exploration**, **Experimentation** and **Evaluation**. As the task required, we conducted one whole iteration with special focus on Co-Creation and Exploration.
-
-_How many iterations, what results, video?_
