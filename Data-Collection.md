@@ -11,6 +11,8 @@ There was an experimentation test-phase of 2 weeks in the Apiano Location Bocken
 - An important insight is that guests at the "noodle counter" rate more negative than guests at the "pizza counter" although the real waiting time is shorter. The difference is pizza-guests can go immediately
 to the table because they get a "timer" which rings when the pizza is ready. 
 
+**Guest questionaire**
+
 ![](https://user-images.githubusercontent.com/43635155/51632793-65f65d00-1f50-11e9-8ac9-e45696ff9c62.png)
 ### Conclusion
 - The Smart Apiano Feedback works
