@@ -12,8 +12,7 @@ There was an experimentation test-phase of 2 weeks in the Apiano Location Bocken
 to the table because they get a "timer" which rings when the pizza is ready. 
 
 **Guest questionaire**
-
-![](https://user-images.githubusercontent.com/43635155/51632793-65f65d00-1f50-11e9-8ac9-e45696ff9c62.png)
+![](https://user-images.githubusercontent.com/43635155/51634616-f9ca2800-1f54-11e9-8537-da0b80440ce5.png)
 ### Conclusion
 - The Smart Apiano Feedback works
 - Hypothesis 1 is right. But there is big difference between the two feedback options. For the evaluation phase the user experience of the star-slider should be optimized.
