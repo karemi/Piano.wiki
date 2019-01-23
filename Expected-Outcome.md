@@ -2,13 +2,16 @@ By using IoT technology to integrate an embedded feedback process, we expect the
 
 ### 1.  Identification of potential for improvement in waiting times: <br>
 By allowing customers to evaluate their waiting time directly at the food counter, Apiano can associate feedback with the food counter and find out which food stations need more staff to prepare food faster. It also allows you to plan your staff more efficiently by redistributing the staff assigned to less frequented food stations.
+In addition to that a "timer" for all food stations can improve the subjective waiting time because can go directly to the table. Another advantage of a "timer" for all food station could be that groups can have a seat at nearly the same time even when the duration of their choice is different. This solves on of Ana´s pain. 
+
 ![](https://user-images.githubusercontent.com/43635147/51426710-bb4c0a80-1bee-11e9-8716-41348844c7bf.png)
 
-### 2. Increase in the quality of the food: <br>
+### 2. Increase in the quality and choice of the food: <br>
 During the checkout process, customers evaluate the quality of the food. By linking this feedback to the food booked on the Apiano card, Apiano can identify potential for improvement in the food preparation process. For example, they could find out: <br> 
 * Which food is the most popular and highest rated food. <br> 
 * Which food is often bought but poorly rated. This could be an indication that it is a popular food, but the recipe should be revised. <br> 
 * Which food is rarely bought and is poorly rated. This food could be taken off the menu, for example.
+* More detailed data allow a better planning. So that even until the late evening hours guest have the full choice. 
 ![](https://user-images.githubusercontent.com/43635147/51426662-0a457000-1bee-11e9-9c7e-dae62ab13075.png)
 
 ### 3. Customers can give feedback without media disruption
