@@ -14,13 +14,15 @@ For validation of hypothesis 1 we produced a prototype for the feedback options.
 
 - This branch gets Smart Apiano Cards - Cards with IoT technology. Cards without NFC-Tags have to be eliminated for experimentation duration. Wether guests nor employees can see a difference. 
 
-- One food counter will be equipped with a "star slider" prototype. 
+- One of the noodle food counter will be equipped with a "star slider" prototype. 
 
 - One side of the cash desk will be equipped with a "smiley box prototype". 
 
 - The planed experimentation duration is two weeks. 
 
-- The number of feedbacks due to number can be elecronicly measured. 
+- The number of feedbacks due to number can be automatically measured. 
+
+- There is one person in the branch who observes the test food counter.
 
 - The subjective perception of Smart Apiano Feedback will be measured by interviews. 
 
