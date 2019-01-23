@@ -8,10 +8,11 @@ Media disruptions occur when information need to be manually transferred between
 
 The Smart Apiano Feedback Service is completely embedded into the existing system architecture of the Smart-Casual-Restaurant. Compared to the [traditional, non-embedded feedback system](https://github.com/karemi/Piano/wiki/Ideation#as-is-situation) it creates following economic benefits:
 
-** Lack of media disruptions within the feedback process dispenses the need for manual data transfer and the associated costs
-** Embedded feedback system 
+* Lack of media disruptions within the feedback process dispenses the need for manual data transfer and the associated costs
+* A feedback system embedded into the restaurants architecture and appliances saves the cost of additional hardware, software or licences to gather feedback externally
+* 
 
-dispenses the need for manual data transfer as it is entirely  
 
---- weniger Medienbrüche, Keine anschaffung und Wartung von 2 geräten, ... keine 2 lizensen, hardware software....
+
+
 --- benefit von feedback, beesere Planung, personal, auswertung,....
