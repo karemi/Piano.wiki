@@ -13,7 +13,12 @@ What do we want to test?
 ![](https://user-images.githubusercontent.com/43635147/51610263-9ae8bc80-1f1c-11e9-8518-66ce1c3ae9bf.png)
 
 ### Prototyp #2: Smileys-Box
-Die Smileys-Box soll beim Check-out-Prozessschritt zum Einsatz kommen. Mit ihr möchten wir einerseits das Auslesen der bestellten Essen sowie die Rückgabe der Apiano Karte und das Feedback geben in einem Schritt vereinen. Dafür haben wir uns gedacht, dass wir für unseren Prototypen eine Box nehmen mit vier Schlitzen. Die ersten drei Schlitze werden mit mit Smileys belegt (good, neutral, bad
+The smileys box is to be used during the check-out process step. On the one hand we want to combine the reading of the ordered food as well as the return of the Apiano card and the feedback in one step. Therefore we thought that we would use a box with four slots for our prototype. The first three slots are covered with smileys (bad, neutral, good) and the fourth slot offers the option "No Feedback". As soon as a card is inserted through the slot, the items on the card are read out and the feedback is stored in the database. These stored data can then be used to perform further analyses, e.g. to revise the menu. Once the card has been dropped through the slot, the display shows the food ordered and the feedback given.
+
+What do we want to test?
+* We want to test if the feedback given is more "honest" than giving feedback to a real person about the food served.
+* In addition we would like to test if this combination of different steps, payment + card return + feedback leads to an efficiency increase in the checkout process.
+* Furthermore it is of interest which of the two feedback variants is used more often.
 
 **[!! Watch the Smileys-Box-Feedback-Video !!](https://ibm.box.com/s/wlle8czzegn5qze888i9gfn452pe2ajq)**
 
