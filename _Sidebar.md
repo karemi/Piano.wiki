@@ -25,7 +25,8 @@
 
 ## [Experimentation](https://github.com/karemi/Piano/wiki/Experimentation)
 
-- [Hypothesen](https://github.com/karemi/Piano/wiki/Hypothesen)
+- [Living Lab Set up](https://github.com/karemi/Piano/wiki/Living-Lab-Set-up)
+- [Test Phase](https://github.com/karemi/Piano/wiki/Test-Phase)
 - [Data Collection](https://github.com/karemi/Piano/wiki/Data-Collection)
 
 ## [Evaluation](https://github.com/karemi/Piano/wiki/Evaluation)
