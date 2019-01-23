@@ -1,15 +1,16 @@
 There was an experimentation test-phase of 2 weeks in the Apiano Location Bockenheimer Landstraße in Frankfurt am Main Germany. 
 
-### Data collected - main results: 
+### Data collected - main results:
 
-- 85% of guests gave their feedback: 95% at the cash-desk with "smiley-box", 75% at the food-counter with "star-slider". 
+- 780 guests gave feedback at food-counter, 4.760 guests used the feedback service at the cash-desk.  This means 95% of the guest gave their feedback with the "smiley-box", 75% with the "star-slider".
+
+- We got nearly 1.000 interviews. 
 
 - The "smiley box" is much easier to use. 
 
 - 60% of guests said the Smart Apiano Feedback Service is an added value: Reasons for: It feels customer oriented and the expect specific optimizations.
 
-- An important insight is that guests at the "noodle counter" rate more negative than guests at the "pizza counter" although the real waiting time is shorter. The difference is pizza-guests can go immediately
-to the table because they get a "timer" which rings when the pizza is ready. 
+- The observer-person stopped the waiting times for the testet food-counter station. An important insight is that guests at the "noodle counter" rate more negative than guests at the "pizza counter" although the real waiting time is shorter. The difference is pizza-guests can go immediatelyto the table because they get a "timer" which rings when the pizza is ready. 
 
 **Guest questionaire**
 ![](https://user-images.githubusercontent.com/43635155/51635072-35b1bd00-1f56-11e9-8fb8-b733347cec97.png)
