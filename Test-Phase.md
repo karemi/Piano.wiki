@@ -12,7 +12,7 @@ What do we want to test?
 
 ![](https://user-images.githubusercontent.com/43635147/51610263-9ae8bc80-1f1c-11e9-8518-66ce1c3ae9bf.png)
 
-### Prototyp #2: Smileys-Box
+### Prototyp #2: Smiley-Box
 The smileys box is to be used during the check-out process step. On the one hand we want to combine the reading of the ordered food as well as the return of the Apiano card and the feedback in one step. Therefore we thought that we would use a box with four slots for our prototype. The first three slots are covered with smileys (bad, neutral, good) and the fourth slot offers the option "No Feedback". As soon as a card is inserted through the slot, the items on the card are read out and the feedback is stored in the database. These stored data can then be used to perform further analyses, e.g. to revise the menu. Once the card has been dropped through the slot, the display shows the food ordered and the feedback given.
 
 What do we want to test?
