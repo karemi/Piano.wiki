@@ -8,3 +8,11 @@ There was an experimentation test-phase of 2 weeks in the Apiano Location Bocken
 
 - 60% of guests said the Smart Apiano Feedback Service is an added value: Reasons for: It feels customer oriented and the expect specific optimizations.
 
+
+
+### Conclusion
+
+- The Smart Apiano Feedback works
+- Hypothesis 1 is right. But there is big difference between the two feedback options. For the evaluation phase the user experience of the star-slider should be optimized.
+- Hypothesis 2 is right. 
+
