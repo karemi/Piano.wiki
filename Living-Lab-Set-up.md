@@ -10,19 +10,19 @@ The design of the living lab set up depends on the hypothesis which should valid
 
 For validation of hypothesis 1 we produced a prototype for the feedback options. The both feedback options "Star Slider" and "Smily Box" are very different. For that reason we measure them separately in one Apiano location.
 
-- The leader of an Apiano branch could apply for a participation. This guaranties an optimal support by employees for such an early test phase. 
+- The leader of an Apiano branch could apply for an experimentation participation. This guaranties an optimal support by employees for such an early test phase. 
 
 - One food counter will be equipped with a "star slider" prototype. 
 
 - One side of the cash desk will be equipped with a "smiley box prototype". 
 
-- The experimentation duration is two weeks. 
+- The planed experimentation duration is two weeks. 
 
 - The number of feedbacks due to number can be elecronicly measured. 
 
 - The subjective perception of Smart Apiano Feedback will be measured by interviews. 
 
-- In case of technical problems it can be switched in the "old" process. 
+- In case of technical problems it can be switched in the process without feedback. 
 
 - In the end there will be also an interview with employees and branch leader to get their impressions. 
   
