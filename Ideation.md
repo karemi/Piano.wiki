@@ -29,7 +29,7 @@ We identified two opportunities to embed feedback processes without media break:
 
 ### Feedback Scale?
 * Traffic light: red, yellow, green
-* Good, neutral, bad
+* Good, neutral, bad (Smiley)
 * Stars 1-5
 * Stars 1-3
 * like/dislike; Thumbs up/down
@@ -37,8 +37,7 @@ We identified two opportunities to embed feedback processes without media break:
 ![](https://user-images.githubusercontent.com/43635147/49688612-221cd500-fb15-11e8-82f8-2e8bef94ad5d.JPG)
 
 ### Priorization of Feedback methods:
-* Traffic light method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
+* Traffic light / Smiley method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
 * Star-slider (1 big reader where device will be slided from left to right to give feedback stars (1-5)
-* Star-tapping (1 reader where the customer taps the device against between 1 and 5 times to give feedback stars (1-5)
 
 -> to be further investigated and tested in exploration & experimentation phase
