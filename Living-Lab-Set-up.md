@@ -12,6 +12,8 @@ For validation of hypothesis 1 we produced a prototype for the feedback options.
 
 - The leader of an Apiano branch could apply for an experimentation participation. This guaranties an optimal support by employees for such an early test phase. 
 
+- This branch gets Smart Apiano Cards - Cards with IoT technology. Cards without NFC-Tags have to be eliminated for experimentation duration. 
+
 - One food counter will be equipped with a "star slider" prototype. 
 
 - One side of the cash desk will be equipped with a "smiley box prototype". 
@@ -26,5 +28,4 @@ For validation of hypothesis 1 we produced a prototype for the feedback options.
 
 - In the end there will be also an interview with employees and branch leader to get their impressions. 
   
-
 
