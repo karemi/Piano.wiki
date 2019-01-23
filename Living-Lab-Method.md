@@ -1,6 +1,6 @@
 The Living Lab is a collaborative research method within an open-innovation ecosystem. The objective is to combine research and innovation in a so-called co-creation approach and develop new innovative ideas and solutions by working in a user-centered way. An integral part of the Living Lab Method is the collaboration and cooperation of users and developers so that all created ideas, scenarios, concepts and related technological artefacts reflect the users experiences, needs and desires and are based on real life use cases. Users are not only testers but actively contribute to the whole innovation process by participating in the creation, exploration, experimentation and evaluation of innovative ideas and concepts.
 
-![](https://user-images.githubusercontent.com/43635179/51612578-084b1c00-1f22-11e9-9a67-76300799b62f.png)
+![](https://user-images.githubusercontent.com/43635179/51613838-a344f580-1f24-11e9-808e-f4b426154735.png)
 
 The Living Lab Method consists of 4 phases:
 
