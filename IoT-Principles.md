@@ -14,9 +14,9 @@ As an embedded IoT solution, the **Smart Apiano Feedback Service** meets all **D
 
 ## Manual Override
 * User intervention can overwrite default settings: The customer in the restaurant is free to ignore the feedback system and follow the As-Is process steps by selecting the field/slot "No Feedback".
-* System recognizes and accepts priority of manual overwrite: Feedback system prioritizes the selection "No Feedback" even if feedback has been submitted before already.
+* System recognizes and accepts priority of manual overwrite: The feedback system prioritizes the selection "No Feedback" even if feedback has been submitted before already.
 
 
 ## Feedback
-* Level of invisibility does not make system status incomprehensible: EXPLAIN
-* System gives feedback on whether or not process was successful: EXPLAIN
+* Level of invisibility does not make system status incomprehensible: The feedback process is explained on screen for both feedback options, making it easy to understand.
+* System gives feedback on whether or not the process was successful: The system displays a "Thank-you-message" on screen after feedback has been submitted, indicating a successful feedback process. 
