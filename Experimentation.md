@@ -8,4 +8,3 @@ After a "successful" exploration phase which can be compared to the problem-solu
 
 
 
-Is the first test of the prototype successful, further extensive testing of the solution within the Living Lab set-up is done. For this, the proper level of technological artefacts to experience live scenarios with a large number of users needs to be ensured. Commonly used methods are testbeds and trials or ethnographic methods. Testing data is collected which will be analyzed in context during the evaluation phase.
