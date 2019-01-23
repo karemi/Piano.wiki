@@ -40,4 +40,4 @@ We identified two opportunities to embed feedback processes without media break:
 * Traffic light / Smiley method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
 * Star-slider (1 big reader where device will be slided from left to right to give feedback stars (1-5)
 
--> to be further investigated and tested in exploration & experimentation phase
+To be further investigated and tested in exploration & experimentation phase
