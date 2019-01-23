@@ -3,3 +3,4 @@ After we identified the two [personas](https://github.com/karemi/Piano/wiki/Pers
 ### Value Proposition Design - Smart Feedback at Apiano
 The Value Proposition Design by Alexander Osterwalder has to sides. The customer profile clarify a deep customer understanding. With the value map shows how you intend to create value for the customer. You achieve FIT between the two when one meets the other. The Value Proposition builds the base for "Customer Segment" and "Unique Value Proposition" in the [canvas model](https://github.com/karemi/Piano/wiki/Lean-Canvas). 
 
+![](https://user-images.githubusercontent.com/43635155/51610773-e485d700-1f1d-11e9-9966-3c3a8d13d544.png)
