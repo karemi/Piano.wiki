@@ -3,7 +3,7 @@ The Living Lab is a collaborative research method within an open-innovation ecos
 ![](https://user-images.githubusercontent.com/43635179/51614043-26fee200-1f25-11e9-93d1-850fedd9cb59.png)
 (Source: https: //www.researchgate.net/figure/The-Living-Lab-process_fig1_234129212)
 
-The Living Lab Method consists of 4 phases:
+The Living Lab Method consists of 4 phases. All phases have been gone through in the creation process of the **Smart Apiano Feedback Service**:
 
 ## **Co-Creation**
 The first phase starts with a detailed analysis of the underlying problems, needs and market conditions that apply to the respective innovation project. In a following ideation session a large amount of ideas is generated, which then is narrowed down in the sub-phase of Co-design, where the most promising idea is picked and refined into a concrete solution. Common tools and methods used in the Co-Creation phase are brainstorming sessions, focus groups as well as interviews and questionnaires.
