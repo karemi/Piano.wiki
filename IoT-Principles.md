@@ -2,19 +2,19 @@
 
 A true IoT solution "embeds" a technology and the connected service into real-world objects and processes. This embedded solution is characterized by a seamless integration into the existing environment without any media disruption or other noticable interruption of performed activities.
 
-The Smart Apiano Feedback Service follows the concept of the Embedded Service. It aims to significantly reduce the media disruptions within the feedback process of a Fast-Casual-Restaurant with a self-service system by embedding the rating of the restaurant service in the physical world and combining it with **process steps (link)** that the customer needs to perform anyway. For our first feedback option regarding the waiting time, realized through our **Prototyp #1: Star-Slider**, the rating activity is combined and integrated within the **process step** of placing the card on a reader device so that the order can be booked on the card. For our second feedback option regarding the meal, realized through our **Prototyp #2: Smiley-Box**, the rating activity is combined and integrated within the **process step** of placing the card on the reader device to show the final order balance.     
+The Smart Apiano Feedback Service follows the concept of the Embedded Service. It aims to significantly reduce the media disruptions within the feedback process of a Fast-Casual-Restaurant with a self-service system by embedding the rating of the restaurant service in the physical world and combining it with **process steps (link)** that the customer needs to perform anyway. For our first feedback option regarding the waiting time, realized through our **Prototyp #1: Star-Slider**, the rating activity is combined and integrated within the process step of placing the card on a reader device so that the order can be booked on the card. For our second feedback option regarding the meal, realized through our **Prototyp #2: Smiley-Box**, the rating activity is combined and integrated within the process step of placing the card on the reader device to show the final order balance.     
 
-As an embedded IoT solution, the Smart Apiano Feedback Service meets all design principles for IoT applications:
+As an embedded IoT solution, the **Smart Apiano Feedback Service** meets all **Design Principles** for IoT applications:
 
 ## Invisibility
-* Technology works in the background / no separate use of technology: EXPLAIN
-* No separate GUI is required: EXPLAIN
+* Technology works in the background / no separate use of technology: The user does not need to operate additional devices as the feedback technology is integrated into existing appliances and infrastructure.
+* No separate GUI is required: The Smart Apiano Feedback Service does not require separate GUIs but uses the GUIs existing in the current process
 
 
 
 ## Manual Override
-* User intervention can overwrite default settings: Customer in Restaurant has the option to ignore the Apiano feedback system
-* System recognizes and accepts priority of manual overwrite: Feedback System / Card readers give preferred treatment
+* User intervention can overwrite default settings: The customer in the restaurant is free to ignore the feedback system and follow the As-Is process steps by selecting the field/slot "No Feedback".
+* System recognizes and accepts priority of manual overwrite: Feedback system prioritizes the selection "No Feedback" even if feedback has been submitted before already.
 
 
 ## Feedback
