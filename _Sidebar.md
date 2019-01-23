@@ -21,7 +21,6 @@
 
 - [Test Platform Set-Up](https://github.com/karemi/Piano/wiki/Test-Platform-Set-up)
 - [Test Phase](https://github.com/karemi/Piano/wiki/Test-Phase)
-- [Exploration Result](https://github.com/karemi/Piano/wiki/Exploration-result-analysis-&-conclusion)
 - [User Story Mapping & MVP](https://github.com/karemi/Piano/wiki/User-Story-Map-&-MVP)
 
 ## [Experimentation](https://github.com/karemi/Piano/wiki/Experimentation)
