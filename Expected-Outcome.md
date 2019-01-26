@@ -20,3 +20,4 @@ Because the feedback process is integrated into the existing ordering and paymen
 
 ### 4. Feedback should lead to actions
 Guests and user are willing to give feedback. They used to do. But on the other the invest of feedback awakes expectations. The interview results in the experimentation phase confirm that the Smart Apiano Feedback Service feels more customer oriented. But this needs proof points. Without visible actions for improvement this positiv effect could be turn back. 
+![](https://user-images.githubusercontent.com/43635147/51786577-7718b700-2166-11e9-87be-b8599e6d1783.png)
