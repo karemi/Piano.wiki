@@ -4,7 +4,7 @@ User story mapping is a technique that can be used to clearly display the big pi
 User story mapping starts with the user tasks: the tasks that have to be completed from the user's point of view. We arrange these user tasks horizontally and sequentially so that they result in a comprehensible story.
 
 -------------------
-![](https://user-images.githubusercontent.com/43635147/51836803-c21b0180-2301-11e9-99ad-f507a0bcb689.png)
+![](https://user-images.githubusercontent.com/43635147/51842407-1a0d3480-2311-11e9-8c0f-13fdcfed3306.png)
 
 ### Minimum Viable Product (MVP)
 
