@@ -4,7 +4,6 @@ User story mapping is a technique that can be used to clearly display the big pi
 User story mapping starts with the user tasks: the tasks that have to be completed from the user's point of view. We arrange these user tasks horizontally and sequentially so that they result in a comprehensible story.
 
 -------------------
-![](https://user-images.githubusercontent.com/43635147/51842407-1a0d3480-2311-11e9-8c0f-13fdcfed3306.png)
 
 ### Minimum Viable Product (MVP)
 
@@ -13,6 +12,7 @@ There are different definitions of the term MVP because there are two different 
 Eric Ries defines a MVP as "that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort." (_The lean startup, Eric Ries, 2012_)
 
 ----------------------
+![](https://user-images.githubusercontent.com/43635147/51842407-1a0d3480-2311-11e9-8c0f-13fdcfed3306.png)
 
 ### Apiano Minimum Viable Product
 In our case we focus on the second approach of a MVP. First, our minimal required technology consists of: 
