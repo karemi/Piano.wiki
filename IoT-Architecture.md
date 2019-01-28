@@ -1,8 +1,27 @@
 The IoT Architecture represents the structure and set up of an IoT solution. For any kind of IoT solution, some sort of data is collected or created by analogue, real-world things, often equipped with sensors. This data will then be transferred and processed, passing through different architecture layers. Data communication between those layers is bilateral but exclusive in a way that only neighbouring layers communicate with each other.
 
+
+## 4 Stage IoT Architecture for the Smart Apiano Feedback Service
+
+**Stage 1: Networked Things (wireless sensors and actuators)**
+
+* Convert information obtained in the outer world into data for analysis
+
+**Stage 2: Data Acquisition System** 
+
+* Output data aggregation and analog-to digital data conversion, measurement & input control
+
+**Stage 3: Edge IT / Framework IT**
+
+* Data structuring and pre-processing
+
+**Stage 4: Data Storage & Analysis**
+
+* In-depth data processing, data analytics and archiving
+
+
 Following Model describes the **IoT Architecture** of the **Smart Apiano Feedback Service** in a schematic way. 
 
-## IoT Architecture for the Smart Apiano Feedback Service
 ![](https://user-images.githubusercontent.com/43635179/51664953-eb165c00-1fba-11e9-8de5-952085618cc5.png)
 
 * The **Apiano Card** is the connected real-world “thing” enabling the IoT feedback process. Information about food, time and feedback is communicated to the next layer via NFC.
