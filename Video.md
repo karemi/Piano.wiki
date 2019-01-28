@@ -1,2 +1,2 @@
 ![](https://user-images.githubusercontent.com/43635147/51829930-f20cd980-22ee-11e9-89cc-dc3b584d4673.gif) <br>
-[!! Watch the Explanation Video !!](https://ibm.box.com/s/ts1cgbarw60l37zcef9v9s7trwl00efq)
+[!! Watch the Explanation Video  !!](https://ibm.box.com/s/ts1cgbarw60l37zcef9v9s7trwl00efq)
