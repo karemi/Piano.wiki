@@ -9,3 +9,4 @@ As the field of application for our IoT solution we chose "Embedded Feedback Sys
 
 ### Procedure
 We applied the **[Living Lab Method](https://github.com/karemi/Piano/wiki/Living-Lab-Method)** that consists of the 4 phases [Co-Creation](https://github.com/karemi/Piano/wiki/Co-Creation), [Exploration](https://github.com/karemi/Piano/wiki/Exploration), [Experimentation](https://github.com/karemi/Piano/wiki/Experimentation) and [Evaluation](https://github.com/karemi/Piano/wiki/Evaluation). As the task required, we conducted one whole iteration with special focus on Co-Creation and Exploration. On top of the findings and results documented in this repository, an explanatory video for the Smart Apiano Feedback Service has been created.
+![](https://user-images.githubusercontent.com/43635147/51844880-a2da9f00-2316-11e9-85df-5439d5fd3f2a.gif)
