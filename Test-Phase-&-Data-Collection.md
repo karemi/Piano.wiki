@@ -13,6 +13,8 @@ There was an experimentation test-phase of 2 weeks in the Apiano Location Bocken
 ![](https://user-images.githubusercontent.com/43635155/51635072-35b1bd00-1f56-11e9-8fb8-b733347cec97.png)
 ### Conclusion
 - The Smart Apiano Feedback works.
-- Hypothesis 1 is right. But there is big difference between the two feedback options. For the evaluation phase the user experience of the star-slider should be optimized.
+- Hypothesis 1 is right. But there is big difference between the two feedback options. For the evaluation phase 
+  the user experience of the star-slider should be optimized. This could be for example a Apiano App feature which 
+  replaces the star slider.
 - Hypothesis 2 is right. 
 - Hypothesis 3 is right. A potential optimization action could be to give guests always a "timer" not only at the pizza counter. 
