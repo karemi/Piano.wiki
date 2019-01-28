@@ -12,9 +12,10 @@ There are different definitions of the term MVP because there are two different 
 Eric Ries defines a MVP as "that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort." (_The lean startup, Eric Ries, 2012_)
 
 ----------------------
+### Apiano Minimum Viable Product
+
 ![](https://user-images.githubusercontent.com/43635147/51842407-1a0d3480-2311-11e9-8c0f-13fdcfed3306.png)
 
-### Apiano Minimum Viable Product
 In our case we focus on the second approach of a MVP. First, our minimal required technology consists of: 
 - A NFC capable card ("Apiano card")
 - Ordersystem capable of launching and finishing the writing process on the card
