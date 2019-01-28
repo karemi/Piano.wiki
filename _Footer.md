@@ -1,1 +1,1 @@
-Documentation by Karen Obernesser, Elke Rossmann, Elias Hagemann, Tim Schütt
+Documentation by Karen O., Elke R., Elias H., Tim S.
