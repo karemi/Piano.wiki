@@ -9,7 +9,7 @@ Every commodity that you buy in the supermarket is wrapped in a box/cover. This 
 
 **How does the Product Box technique work?** <br>
 Every team member creates the front side of a product box. The front side should include a product name, a picture, slogan and 3-4 main selling points. At the end, the team members discuss the different boxes and reach a consensus. 
-***
+
 ### The Product Box - front side
 
 ![](https://user-images.githubusercontent.com/43635155/51835397-95fd8180-22fd-11e9-82b7-7569af6ac88b.jpg)
