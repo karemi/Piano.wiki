@@ -4,7 +4,7 @@ After a "successful" exploration phase which can be compared to the problem-solu
 
 - Living lab set up
 - Test Phase 
-- Data Collection and Conclusion
+- Data Collection
 
 
 
