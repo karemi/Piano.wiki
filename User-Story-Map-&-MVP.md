@@ -34,5 +34,12 @@ Minimal features of the ordersystem include:
 -------
 ### Future Releases
 
-The following section explo future releases 
-- 
+The following section explores, what future releases could include. At the center of future releases or iteration 2 is the "upgrade" of the Apiano card to a digital version in an app. The "card" therefore is integrated in an app with additional features available.
+- GPS System to track exact movement in waiting line
+- Personalized recommendations in the App
+- In-App order 
+- Provide in-App feedback to avoid media break
+- See stored food items
+- Follow up on feedback
+- Paying with phone
+- Real-time analysis of waiting time & food quality
