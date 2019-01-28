@@ -1,5 +1,6 @@
 ### Product Vision
 To bring an idea to life you have to convince the stakeholder to invest in your product idea. How could we convince the Apiano management to invest in the Apiano Smart Feedback and how could we win branch leaders to test it. For that reason we developed a product vision. For this we used the Product Box technique which is used in the agile planning process to deliver a base for the user stories.
+***
 
 ### The Product Box technique
 
