@@ -20,6 +20,7 @@ In our case we focus on the second approach of a MVP. First, our minimal require
 - Ordersystem capable of launching and finishing the writing process on the card
 - NFC Reader with swiping function (display)
 - Equipment with slits for 4 NFC reader 
+
 Minimal features of the ordersystem include:
 - Access food information
 - Store order on card
