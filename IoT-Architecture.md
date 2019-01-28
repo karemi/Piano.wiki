@@ -6,23 +6,26 @@
 
 **Perception Layer**
 
-The Perception Layer, also known as Device Layer, consists of physical objects and sensor devices and deals with the identification and collection of objects specific information by the sensor devices. The collected information is then passed to the Network layer for its secure transmission to the information processing system.
+The Perception Layer, also known as Device Layer, consists of physical objects and sensor devices and deals with the identification and collection of objects specific information by the sensor devices. The collected information is then passed to the Network layer for its secure transmission to the information processing system. 
+For the Smart Apiano Feedback Service, the Perception Layer consists of the Apiano Card transferring the feedback data to the NFC Reading Device.
 
 **Network Layer**
 
 The Network Layer, also known as Transmission Layer, securely transfers the information from sensor devices to the information processing system. The transmission medium can be wired or wireless and technology depends upon the sensor device.
+For the Smart Apiano Feedback Service, here the gathered feedback data is transmitted via Wifi to the pre-processing unit in the Apiano Cloud.  
 
 **Middleware Layer**
 
-The Middleware Layer processes information and and performs data analytics.
+The Middleware Layer stores the received data in a database, and performs data pre-processing and analytics. In the case of Apiano, this is conducted by the data storage and pre-processing unit in the Apiano Cloud.
 
 **Application Layer**
 
 The Application Layer provides management of applications based on the objects information processed in the Middleware Layer. It also is responsible for graphic data representation and maintenance of Smart Applications.
+For Apiano, Smart Applications in the Apiano Cloud create visual results for analyzed data.
 
 **Business Layer**
 
-This layer is responsible for the management of overall IoT system including the applications and services as well as alignment with the overall Business Model.
+This layer is responsible for the management of overall IoT system including the applications and services as well as alignment with the overall Business Model. The Smart Apiano Feedback Service helps to improve the Apiano Business Model by giving insights for product and service improvements.
 
 
 
