@@ -2,7 +2,7 @@
 
 ### AS-IS-Situation:
 The current process in the self-service-restaurant Apiano is describe below.
-![](https://user-images.githubusercontent.com/43635147/49688478-20521200-fb13-11e8-8c6f-156217e1a8c1.JPG)
+![](https://user-images.githubusercontent.com/43635147/51838168-d3fea380-2305-11e9-9966-096e66001195.png)
 As described the current technologies which are used are: 
 * NFC-cards to store the order
 * NFC-readers to write and read the order information on the card
