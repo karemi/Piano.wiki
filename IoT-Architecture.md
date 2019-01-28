@@ -6,7 +6,7 @@
 
 ## 4 Stage IoT Architecture for the Smart Apiano Feedback Service
 
-The 4 Stage IoT Architecture represents the structure and set up of an IoT solution. For any kind of IoT solution, some sort of data is collected or created by analogue, real-world things, often equipped with sensors. This data will then be transferred and processed, passing through different architecture layers. Data communication between those layers is bilateral but exclusive in a way that only neighbouring layers communicate with each other.
+The 4 Stage IoT Architecture represents the structure and set up of an IoT solution from a process view. For any kind of IoT solution, some sort of data is collected or created by analogue, real-world things, often equipped with sensors. This data will then be transferred and processed, passing through different architecture layers. Data communication between those layers is bilateral but exclusive in a way that only neighbouring layers communicate with each other.
 
 **Stage 1: Networked Things (wireless sensors and actuators)**
 
