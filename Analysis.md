@@ -31,3 +31,5 @@ You can find a more detailed analysis of the As-Is process and what IoT possibil
 ### Limitations / Points to consider:
 - Feedback is influenced by human interaction with restaurant employees (social pressure)
 - Difference between food or service feedback not obvious
+
+![](https://user-images.githubusercontent.com/43635147/51843098-9f451900-2312-11e9-95bc-5aa09cf75791.gif)
