@@ -1,9 +1,10 @@
 ## How to embed a feedback process into the existing self-service restaurant customer journey?
 
 ### AS-IS-Situation:
-The current process in the self-service-restaurant Apiano is describe below.
+The current process in the self-service-restaurant Apiano is described below.
 ![](https://user-images.githubusercontent.com/43635147/51838168-d3fea380-2305-11e9-9966-096e66001195.png)
-As described the current technologies which are used are: 
+
+As described, the currently used technologies are: 
 * NFC-cards to store the order
 * NFC-readers to write and read the order information on the card
 * computers to enter food order into the system so it can be written on the card
@@ -38,6 +39,6 @@ We identified two opportunities to embed feedback processes without media break:
 
 ### Priorization of Feedback methods:
 * Traffic light / Smiley method (3 readers in different colours, customer selects colour (red,yellow,green) to give feedback
-* Star-slider (1 big reader where device will be slided from left to right to give feedback stars (1-5)
+* Star-slider (1 big reader where the device will be slided from left to right to give feedback stars (1-5)
 
 To be further investigated and tested in exploration & experimentation phase
