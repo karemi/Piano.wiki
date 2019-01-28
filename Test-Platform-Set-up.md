@@ -1,7 +1,7 @@
 ## What could the set-up of a test platform look like?
 
 ### Conductive considerations
-In the [Ideation](https://github.com/karemi/Piano/wiki/Ideation) Section we thought about which feedback methods would be useful and practicable.
+In the [Ideation](https://github.com/karemi/Piano/wiki/Ideation) section we thought about which feedback methods would be useful and practicable.
 Since we identified two points in the current order & payment process where feedback could be integrated, we also decided to test two feedback variants.
 It is important that the feedback variants are seamlessly embedded into the process and carried out using the Apiano Card without any media disruption or noticeable interruption.
 
