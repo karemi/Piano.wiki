@@ -11,6 +11,7 @@ User story mapping starts with the user tasks: the tasks that have to be complet
 There are different definitions of the term MVP because there are two different ways to use it. A MVP can be used primarily to learn something. The process ist not about delivering value to the market but about figuring out what the market wants. In other cases, a small version of a product or a feature is created because it's about delivering value to the market as quickly as possible. But also in this second case one should be able to learn from it, even if that’s not the primary focus.
 
 Eric Ries defines a MVP as "that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort." (_The lean startup, Eric Ries, 2012_)
+
 ----------------------
 
 ### Apiano Minimum Viable Product
