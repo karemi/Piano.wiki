@@ -8,7 +8,7 @@ What do we want to test?
 * We would also like to test whether there are any operating difficulties with this type of feedback.
 * Of course, it is also exciting to see how many people give feedback at all or choose the "No Feedback" option.
 
-**[!! Watch the Star-Slider-Feedback-Video !!](https://ibm.box.com/s/xn4iorpfz1sya7hhvsbqw2yqv8vr24fx)**
+**[!! DEMO: Watch the Star-Slider-Feedback-Video !!](https://ibm.box.com/s/xn4iorpfz1sya7hhvsbqw2yqv8vr24fx)**
 
 ![](https://user-images.githubusercontent.com/43635147/51610263-9ae8bc80-1f1c-11e9-8518-66ce1c3ae9bf.png)
 
@@ -20,6 +20,6 @@ What do we want to test?
 * In addition we would like to test if this combination of different steps, payment + card return + feedback leads to an efficiency increase of feedbacks in the checkout process.
 * Furthermore it is of interest which of the two feedback variants is used more often.
 
-**[!! Watch the Smileys-Box-Feedback-Video !!](https://ibm.box.com/s/wlle8czzegn5qze888i9gfn452pe2ajq)**
+**[!! DEMO: Watch the Smileys-Box-Feedback-Video !!](https://ibm.box.com/s/wlle8czzegn5qze888i9gfn452pe2ajq)**
 
 ![](https://user-images.githubusercontent.com/43635147/51611676-1c8e1980-1f20-11e9-9ded-a2f0a84dcbf3.png)
