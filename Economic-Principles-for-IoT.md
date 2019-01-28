@@ -11,3 +11,5 @@ The Smart Apiano Feedback Service is completely embedded into the existing syste
 * Lack of media disruptions within the feedback process dispenses the need for manual data transfer and the associated costs
 * A feedback system embedded into the restaurants architecture and appliances saves the cost of additional hardware, software or licences to gather feedback externally
 * Embedded feedback solution and the lack of media disruptions increases customers willingness to give feedback. More individual feedback will result in improvements of food and service, leading to higher customer satisfaction and ultimately to higher income (as elaborated in [Product Vision](https://github.com/karemi/Piano/wiki/Product-Vision#the-product-box) and [Expected Outcome](https://github.com/karemi/Piano/wiki/Expected-Outcome))
+
+![](https://user-images.githubusercontent.com/43635147/51848423-db31ab80-231d-11e9-8325-117f28841a75.png)
