@@ -7,9 +7,9 @@ To bring an idea to life you have to sell your product to stakeholders. How coul
 Every commodity that you buy in the supermarket is wrapped in a box/cover. This box is the main medium for manufacturing companies to market. The limit print space on the box forces to communicate efficiently for what the product stands for. The benefit of this technique is to reach a consensus on the most important benefits and features offered.
 
 **How does the Product Box technique work?** <br>
-Every team member creates a product box. The front side should include a product name, a picture, slogan and 3 to 4 main selling points. The back side should include more detailed view of the product and features. In the end the team members discuss the different boxes and reach a consensus. 
+Every team member creates the front side of a product box. The front side should include a product name, a picture, slogan and 3 to 4 main selling points. In the end the team members discuss the different boxes and reach a consensus. 
 ***
-### The Product Box
+### The Product Box - front side
 
 ![](https://user-images.githubusercontent.com/43635155/51835397-95fd8180-22fd-11e9-82b7-7569af6ac88b.jpg)
 
