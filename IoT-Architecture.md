@@ -1,6 +1,8 @@
+## 5 Layer IoT Architecture
 
 ![](https://user-images.githubusercontent.com/43635179/51839420-766c5600-2309-11e9-94cc-617e5a9d8595.gif)
 
+(Source: Future Internet: The Internet of Things Architecture, Possible Applications and Key Challenges, https: //ieeexplore.ieee.org/abstract/document/6424332)
 
 ## 4 Stage IoT Architecture for the Smart Apiano Feedback Service
 
