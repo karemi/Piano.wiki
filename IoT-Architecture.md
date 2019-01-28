@@ -4,6 +4,30 @@
 
 (Source: Future Internet: The Internet of Things Architecture, Possible Applications and Key Challenges, https: //ieeexplore.ieee.org/abstract/document/6424332)
 
+**Perception Layer**
+
+The Perception Layer, also known as Device Layer, consists of physical objects and sensor devices and deals with the identification and collection of objects specific information by the sensor devices. The collected information is then passed to the Network layer for its secure transmission to the information processing system.
+
+**Network Layer**
+
+The Network Layer, also known as Transmission Layer, securely transfers the information from sensor devices to the information processing system. The transmission medium can be wired or wireless and technology depends upon the sensor device.
+
+**Middleware Layer**
+
+The Middleware Layer processes information and and performs data analytics.
+
+**Application Layer**
+
+The Application Layer provides management of applications based on the objects information processed in the Middleware Layer. It also is responsible for graphic data representation and maintenance of Smart Applications.
+
+**Business Layer**
+
+This layer is responsible for the management of overall IoT system including the applications and services as well as alignment with the overall Business Model.
+
+
+
+
+
 ## 4 Stage IoT Architecture for the Smart Apiano Feedback Service
 
 The 4 Stage IoT Architecture represents the structure and set up of an IoT solution from a process view. For any kind of IoT solution, some sort of data is collected or created by analogue, real-world things, often equipped with sensors. This data will then be transferred and processed, passing through different architecture layers. Data communication between those layers is bilateral but exclusive in a way that only neighbouring layers communicate with each other.
