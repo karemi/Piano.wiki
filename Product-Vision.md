@@ -11,6 +11,4 @@ Every team member creates a product box. The front side should include a product
 ***
 ### The Product Box
 
-![](https://user-images.githubusercontent.com/43635155/51631750-c768fc80-1f4d-11e9-9298-848baae8bc05.png)
-
 
