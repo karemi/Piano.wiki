@@ -1,5 +1,5 @@
-# Apiano IoT Project 
-### Welcome to the Apiano wiki! - Facilitating effortless and immediate customer feedback in Fast-Casual-Restaurants
+# Welcome to our IoT project wiki "Apiano"
+### Facilitating effortless and immediate customer feedback in Fast-Casual-Restaurants
 ![](https://user-images.githubusercontent.com/43635147/51825396-f92eea00-22e4-11e9-8ec9-b131544fe8fc.gif)
 
 We are 4 Master students at Herman Hollerith Zentrum in Böblingen, graduating in "Digital Business Management".
