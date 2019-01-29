@@ -1,4 +1,4 @@
-# Welcome to our IoT project wiki "Apiano"
+# Welcome to the wiki of our IoT project "Apiano"
 ### Facilitating effortless and immediate customer feedback in Fast-Casual-Restaurants
 ![](https://user-images.githubusercontent.com/43635147/51825396-f92eea00-22e4-11e9-8ec9-b131544fe8fc.gif)
 
